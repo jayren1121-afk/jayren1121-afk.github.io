@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StarStroll 隱私權政策</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #02040c;
+    color: #f4f6fa;
+    font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.55;
+  }
+  main { max-width: 40rem; margin: 0 auto; padding: 28px 20px 64px; }
+  h1 { font-size: 2rem; letter-spacing: 0.03em; margin: 0; }
+  .sub { color: #e8c56b; font-size: 0.95rem; margin: 6px 0 0; }
+  .meta { color: #9aa3b2; font-size: 0.92rem; margin: 14px 0; }
+  a { color: #8ab4f8; }
+  h2 { font-size: 1.35rem; margin: 2.2rem 0 0.6rem; }
+  h3 { font-size: 1.05rem; margin: 1.3rem 0 0.35rem; }
+  p { margin: 0.45rem 0 0.7rem; color: #d5dbe6; }
+  hr { border: 0; border-top: 1px solid rgba(255,255,255,0.12); margin: 2.5rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>StarStroll</h1>
+  <p class="sub">漫步星途</p>
+  <p class="meta">隱私權政策<br>生效日 2026-12-07<br>開發者 戴潔人（JayTai），台灣<br>
+    <a href="mailto:jayren1121@gmail.com">jayren1121@gmail.com</a></p>
+
+  <h2>這份說明涵蓋什麼</h2>
+  <p>這是 StarStroll（漫步星途）的隱私權政策，說明這個 Android App 實際怎麼處理資料。開發者是戴潔人（JayTai），台灣。聯絡信箱是 <a href="mailto:jayren1121@gmail.com">jayren1121@gmail.com</a>。生效日是 2026-12-07。這份網頁的網址是 <a href="https://jayren1121-afk.github.io/starstroll-privacy/">https://jayren1121-afk.github.io/starstroll-privacy/</a>。</p>
+
+  <h2>我們讀取什麼，以及為什麼</h2>
+  <h3>走路</h3>
+  <p>你若允許 Health Connect，App 只讀取步數與步行距離，不會寫入健康資料。沒有 Health Connect，或它沒有回報距離時，改用手機計步器（活動辨識權限）；距離就用步數 × 75 公分。這些數字只用來推進航程、顯示今日步數與距離、每日日誌，以及簽到。</p>
+  <p>存在手機上的是換算後的結果，不是 Health Connect 的原始紀錄：累積與當日的步數和公尺、航行公里、簽到公里、每日日誌（日期、步數、公尺、當日航行公里，最多保留 730 天）、已抵達的航段，以及計步器上一次的讀數，用來分辨新的步數。</p>
+  <h3>Google 登入</h3>
+  <p>登入不是走路的條件。分享前會請你登入。App 只向 Google 要求 email 這個範圍，把 Google 登入憑證交給 Firebase Authentication（Google 的專案 starstroll-33271），用來完成登入。旅程檔不存你的 email，只記下你已登入，畫面顯示「Google 帳號 · 已登入」，不顯示完整 email。我們沒有自己的帳號伺服器，也不把航程上傳到那個帳號。</p>
+  <h3>訂閱</h3>
+  <p>畫面上的價格是每月 NT$60，權益只有走路距離 ×2，Google Play 商品 id 是 starstroll_monthly。這個版本沒有接上 Google Play 結帳。按下按鈕不會開始購買，我們也不收集付款資料。旅程檔裡有一個訂閱欄位，目前保持關閉。</p>
+  <h3>獎勵廣告</h3>
+  <p>主畫面右下角可以看一支 Google AdMob 的獎勵廣告，每個本地日一次。看完推進 1 公里；訂閱的兩倍不算進這 1 公里。沒有載入廣告就不會推進。AdMob 和它的廣告合作夥伴可能使用廣告 ID 與裝置資訊來播出廣告和衡量成效。我們不把步數或航程交給廣告。Google 的廣告政策在 <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>，隱私權政策在 <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>。重設或停用廣告 ID：Android 設定 → 安全性與隱私權 → 隱私權 → 廣告，刪除廣告 ID，或關閉廣告個人化。</p>
+  <h3>分享</h3>
+  <p>只有你自己按分享才會發生。App 在手機上做一張卡片：你已抵達的行星圖片（旅途從水星出發，所以一開始是水星）、句子「我在 StarStroll 抵達了該行星！」，以及 StarStroll 這個名字。同一句話和這張圖會交給你選的 LINE、Instagram、WhatsApp，或系統分享表裡的其他 App。我們不把卡片上傳到自己的伺服器，也不存進相簿。為了讓 Android 把圖交出去，會在 App 的快取寫一個暫存檔。</p>
+  <h3>其他設定與音樂</h3>
+  <p>其他存在手機上的設定：語言、音樂開關與音量、每日提醒開關（只記住，這個版本不會排程通知）、陀螺儀環顧開關，以及是否已經看過計步說明。背景音樂是包在 App 裡的一首檔案，不從網路串流。</p>
+
+  <h2>我們不做的事</h2>
+  <p>沒有分析，也沒有當機回報。沒有相機，也沒有相簿。不讀聯絡人，不用 GPS，也不記錄你走過的地圖。步數和距離不是位置。除了你主動登入，以及你點開的獎勵廣告會連到 Google，App 沒有自己的後端。</p>
+
+  <h2>存在哪裡</h2>
+  <p>旅程存在 App 私有目錄的 journey.json。分享卡片的暫存檔在快取目錄。你若登入，Firebase SDK 會在這支手機上記住登入狀態。這些都在 App 的沙盒裡，不上傳到我們的伺服器。</p>
+
+  <h2>給誰</h2>
+  <p>Google：只有你登入時，為了完成 Firebase Authentication。步數和航程不會跟著送去。</p>
+  <p>你選的分享對象：LINE、Instagram、WhatsApp，或系統分享表裡你點的 App，只收到那張卡片和那句話。那些服務不是我們經營的。</p>
+  <p>Health Connect 的讀取留在手機上。我們不把那些讀數交給 Google 或我們自己。</p>
+
+  <h2>留多久</h2>
+  <p>旅程檔會留到你刪除這段旅程、清除 App 資料，或解除安裝。每日日誌在這個檔案裡最多 730 天。登出只結束這支手機上的 Google 與 Firebase 登入，不刪旅程。你在系統裡撤銷 Health Connect 或活動辨識之後，App 不再讀新的資料；已經算進旅程檔的數字還在，直到你刪掉。分享用的暫存圖會隨快取清除或解除安裝一起消失。</p>
+
+  <h2>怎麼刪</h2>
+  <p>選單裡「刪除目前紀錄」會把旅程歸零，回到水星。這個動作不能復原，也不會把你登出。</p>
+  <p>帳號頁的「登出」會結束這支手機上的 Google 與 Firebase 登入。旅程還在。</p>
+  <p>到 Android 設定的 Health Connect 撤銷 StarStroll 的存取，就不再讀步數和距離。</p>
+  <p>到 Android 設定清除 StarStroll 的儲存空間，或解除安裝，會刪掉旅程檔和這支手機上的登入狀態。</p>
+
+  <h2>兒童</h2>
+  <p>StarStroll 不是做給 13 歲以下兒童的。我們不會故意收集兒童的個人資料。App 不問年齡。如果你認為孩子登入了，請寫信給我們，並在那支手機上登出、清除 App 資料。</p>
+
+  <h2>變更</h2>
+  <p>上面的日期就是生效日。App 關於頁裡的這一份和這個網頁會一起更新。我們沒有推播可以另外通知。生效日之後繼續使用，就是依新的內容。</p>
+
+  <h2>聯絡</h2>
+  <p>戴潔人（JayTai），台灣。<a href="mailto:jayren1121@gmail.com">jayren1121@gmail.com</a>。</p>
+
+  <hr>
+
+  <h2>Privacy Policy</h2>
+  <p class="meta">Effective 2026-12-07<br>Developer 戴潔人 (JayTai), Taiwan<br>
+    <a href="mailto:jayren1121@gmail.com">jayren1121@gmail.com</a><br>
+    <a href="https://jayren1121-afk.github.io/starstroll-privacy/">https://jayren1121-afk.github.io/starstroll-privacy/</a></p>
+
+  <h3>What this covers</h3>
+  <p>This is the privacy policy for StarStroll (漫步星途). It describes what this Android app actually does with data. The developer is 戴潔人 (JayTai), in Taiwan. The contact email is <a href="mailto:jayren1121@gmail.com">jayren1121@gmail.com</a>. It takes effect on 2026-12-07.</p>
+
+  <h3>Walking</h3>
+  <p>If you allow Health Connect, the app reads step count and walking distance only. It does not write health data. Without Health Connect, or when it reports no distance, the phone pedometer is used (activity-recognition permission) and distance is steps × 75 cm. Those numbers only advance the voyage and show today’s steps, distance, the daily log, and check-in.</p>
+  <p>What is stored is the derived result, not the raw Health Connect records: total and today’s steps and metres, voyage kilometres, check-in kilometres, a daily log of date, steps, metres and that day’s voyage kilometres (kept for at most 730 days), which legs you have arrived at, and the pedometer’s last reading so new steps can be told from old ones.</p>
+
+  <h3>Google sign-in</h3>
+  <p>Walking does not require it. Sharing asks you to sign in first. The app requests only the email scope, and sends the Google credential to Firebase Authentication (Google project starstroll-33271) so the sign-in can finish. The journey file does not store your email. It stores that you are signed in, shown as “Google 帳號 · 已登入”, and the app does not show the full email. We do not run our own account server, and the voyage is not uploaded to that account.</p>
+
+  <h3>Subscription</h3>
+  <p>The price shown is NT$60 per month. The only benefit is walking distance ×2. The Google Play product id is starstroll_monthly. This version is not connected to Google Play Billing. The button does not start a purchase, and we do not collect payment details. The journey file has a subscription field, and it stays off.</p>
+  <h3>Rewarded ads</h3>
+  <p>A button at the bottom-right of the main scene can play one Google AdMob rewarded ad per local day. Watching it adds 1 km. The subscription’s 2× does not apply to that kilometre. If no ad loads, nothing is added. AdMob and its advertising partners may use the advertising ID and device information to show and measure ads. We do not send steps or the voyage to the ad. Google’s ad policy is <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a> and its privacy policy is <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. To reset or opt out of the advertising ID: Android Settings → Security &amp; privacy → Privacy → Ads, then delete the advertising ID or turn off ad personalisation.</p>
+
+  <h3>Sharing</h3>
+  <p>It happens only when you tap share. The app builds a card on the phone: the picture of the planet you have reached (the voyage starts at Mercury, so that is the first one), the sentence “I reached {planet} on StarStroll!”, and the name StarStroll. That image and the same sentence are handed to LINE, Instagram, WhatsApp, or another app you pick in the system share sheet. We do not upload the card to a server of our own, and we do not save it to the gallery. A temporary file is written in the app cache so Android can hand the image over.</p>
+
+  <h3>Other settings and music</h3>
+  <p>Other settings stored on the phone: language, music on or off and volume, the daily-reminder switch (saved only; this version does not schedule a notification), gyroscope look, and whether the step explanation has been shown. The background music is one file inside the app. It is not streamed.</p>
+
+  <h3>What we do not do</h3>
+  <p>No analytics and no crash reporting. No camera and no photo gallery. No contacts, no GPS, and no map of where you walked. Steps and distance are not a location. Aside from sign-in, which you start, and a rewarded ad, which you start, the app has no backend of its own.</p>
+
+  <h3>Where it is stored</h3>
+  <p>The journey is journey.json in the app’s private documents folder. The share card’s temporary file is in the cache folder. If you sign in, the Firebase SDK remembers that session on this phone. None of this is uploaded to a server we run.</p>
+
+  <h3>Who else receives it</h3>
+  <p>Google, only if you sign in, and only to complete Firebase Authentication. Steps and the voyage are not sent with it.</p>
+  <p>The share target you pick: LINE, Instagram, WhatsApp, or another app in the system share sheet receives the card and the sentence. We do not operate those services.</p>
+  <p>Health Connect readings stay on the phone. We do not send them to Google or to ourselves.</p>
+
+  <h3>How long it is kept</h3>
+  <p>The journey file stays until you delete the journey, clear the app’s storage, or uninstall. The daily log inside that file is capped at 730 days. Signing out ends the Google and Firebase session on this phone. It does not delete the journey. After you revoke Health Connect or activity recognition, the app stops reading new data. Figures already saved in the journey file remain until you delete them. The temporary share image goes away with the cache or when you uninstall.</p>
+
+  <h3>How to delete it</h3>
+  <p>“Delete this journey” in the menu returns the voyage to Mercury. It cannot be undone, and it does not sign you out.</p>
+  <p>“Sign out” on the account page ends the Google and Firebase session on this phone. The journey remains.</p>
+  <p>Revoke StarStroll in Android’s Health Connect settings to stop step and distance reads.</p>
+  <p>Clear StarStroll’s storage in Android settings, or uninstall the app, to remove the journey file and the local session.</p>
+
+  <h3>Children</h3>
+  <p>StarStroll is not directed at children under 13. We do not knowingly collect personal information from children. The app does not ask for an age. If you believe a child signed in, email us, then sign out and clear the app’s data on that phone.</p>
+
+  <h3>Changes</h3>
+  <p>The date above is the effective date. The in-app page and this web page are updated together. We have no push channel to announce a change separately. Using the app after that date means the new text applies.</p>
+
+  <h3>Contact</h3>
+  <p>戴潔人 (JayTai), Taiwan. <a href="mailto:jayren1121@gmail.com">jayren1121@gmail.com</a>.</p>
+</main>
+</body>
+</html>
